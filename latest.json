@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "product": "pilotADSBos",
-  "generated": "2026-10-31T17:00:48Z",
+  "generated": "2026-11-04T22:05:00Z",
   "tier1": {
-    "version": "0.25.20",
+    "version": "0.25.21",
     "arch": "arm64",
     "min_ota_from": "0.24.89",
-    "url": "https://raw.githubusercontent.com/3dMappingTools/pilotADSBos-releases/main/ota/0.25.20/dpcore-arm64",
-    "sha256": "92b2e7595686d1e00bcd7f64d63e18c9a9c5b83f4f32d7545fd558cdf1d2f5a9",
-    "size": 18039738,
-    "signature": "1yFF6B6m6eFRezi8_cpjZ16n7YeC2jMUjY9lgPqkoOhV6vG9oAjNQFgxxrEkfIrf6HwAaRex1HKxPlY4sUmZAw",
+    "url": "https://raw.githubusercontent.com/3dMappingTools/pilotADSBos-releases/main/ota/0.25.21/dpcore-arm64",
+    "sha256": "ddd83c020cb29f34e0efa1a60c8e34ab3c578a896009dd1dd5b47d8c6ef445ab",
+    "size": 18041770,
+    "signature": "DSmuII1nyt-gpIff9dwFIvrBRTVbp_bI0VwykuZUiVHTgpYolS5miG3xwP_5c82xh6SXGNWoaW2RRTz2FQUYAg",
     "notes": "Minor bug fixes. Installs in a few seconds from the app, no card removal."
   },
   "tier2": {
-    "version": "0.25.20",
-    "filename": "pilotadsbos-0.25.20-release-2cb7f9b.img.xz",
-    "url": "https://github.com/3dMappingTools/pilotADSBos-releases/releases/download/0.25.20/pilotadsbos-0.25.20-release-2cb7f9b.img.xz",
-    "sha256": "c6ef58ac6040f45e6635a23c80689864e9c19a8d073350a394c69c5286ab1171",
-    "size": 593202044,
-    "released": "2026-10-31T17:00:48Z",
-    "release_page": "https://github.com/3dMappingTools/pilotADSBos-releases/releases/tag/0.25.20",
+    "version": "0.25.21",
+    "filename": "pilotadsbos-0.25.21-release-e122b18.img.xz",
+    "url": "https://github.com/3dMappingTools/pilotADSBos-releases/releases/download/0.25.21/pilotadsbos-0.25.21-release-e122b18.img.xz",
+    "sha256": "4a37811a21086c1ee89ef747de248938c10e214f1972c83c66bfc3de35fdd85d",
+    "size": 598053568,
+    "released": "2026-11-04T22:05:00Z",
+    "release_page": "https://github.com/3dMappingTools/pilotADSBos-releases/releases/tag/0.25.21",
     "instructions_url": "https://pilotadsb.com/pages/byod",
     "notes": "Minor bug fixes."
   }
